@@ -36,5 +36,5 @@ My day-to-day work is conducted in private enterprise environments. I use GitHub
 
 ### Contact
 
-- LinkedIn: https://linkedin.com/in/volkanick53
+- LinkedIn: https://linkedin.com/in/volkanick
 - Email: v.ocakli@gmail.com
